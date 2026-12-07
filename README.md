@@ -1,16 +1,31 @@
 # ProfileLauncher
 
 Pick Chrome profiles (or a saved group) and open them all with one click, each in a
-maximized or full-screen window. Windows 10/11, Python 3.11+, tkinter and ctypes only.
+maximized or full-screen window. Windows 10/11 with Google Chrome.
 
-## Run
+## Download
+
+1. Download **[ProfileLauncher.exe](https://github.com/umer-1010/ProfileLauncher/releases/latest/download/ProfileLauncher.exe)**
+   from the [latest release](https://github.com/umer-1010/ProfileLauncher/releases/latest).
+2. Double-click it. No install and no Python needed.
+3. If Windows SmartScreen says "Windows protected your PC" (the file isn't code-signed),
+   click **More info > Run anyway**.
+
+Your profiles appear automatically. Tick some and click **Open selected**, or use
+**Manage groups** to save groups you can open with one click. Groups and settings are
+stored in `%APPDATA%\ProfileLauncher`.
+
+## Run from source
+
+Needs Python 3.11+ (tkinter and ctypes only, no other packages):
 
 ```powershell
+git clone https://github.com/umer-1010/ProfileLauncher.git
+cd ProfileLauncher
 python main.py
 ```
 
-Or run the built `dist\ProfileLauncher.exe`. Only one copy runs at a time; starting it
-again brings the running one to the front.
+Only one copy runs at a time; starting it again brings the running one to the front.
 
 ## Build the .exe
 
